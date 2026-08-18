@@ -13,13 +13,17 @@ const PAPERS = [
 const DURATION_SECONDS = 2 * 60 * 60; // 2 hours, matches the real exam
 const NEGATIVE_MARK_FRACTION = 1 / 3;
 
+const MOBILE_BREAKPOINT = 640;
+
 const state = {
   paper: null,       // loaded { id, title, questions }
+  mode: "test",        // 'test' | 'revision'
   answers: {},        // { [questionId]: 'A'|'B'|'C'|'D' }
   currentIndex: 0,
   remainingSeconds: DURATION_SECONDS,
   timerHandle: null,
   reviewFilter: "all",
+  paletteOpen: true,
 };
 
 const el = (id) => document.getElementById(id);
@@ -59,26 +63,38 @@ function renderHome() {
       <div class="meta">100 questions · 2 hours · negative marking 1/3</div>
       ${p.warning ? `<div class="paper-warning">⚠ ${p.warning}</div>` : ""}
       ${best ? `<div class="best-score">Best score: ${best.score} / ${best.outOf}</div>` : ""}
-      <button class="btn btn-primary" data-start="${p.id}">Start test</button>
+      <div class="card-actions">
+        <button class="btn btn-primary" data-start="${p.id}">Start test</button>
+        <button class="btn btn-secondary" data-revise="${p.id}">Revise answers</button>
+      </div>
     `;
     grid.appendChild(card);
   });
   grid.querySelectorAll("[data-start]").forEach((btn) => {
-    btn.addEventListener("click", () => startTest(btn.getAttribute("data-start")));
+    btn.addEventListener("click", () => startPaper(btn.getAttribute("data-start"), "test"));
+  });
+  grid.querySelectorAll("[data-revise]").forEach((btn) => {
+    btn.addEventListener("click", () => startPaper(btn.getAttribute("data-revise"), "revision"));
   });
 }
 
-async function startTest(paperId) {
+async function startPaper(paperId, mode) {
   const meta = PAPERS.find((p) => p.id === paperId);
   try {
     const res = await fetch(meta.file);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     state.paper = data;
+    state.mode = mode;
     state.answers = {};
     state.currentIndex = 0;
     state.remainingSeconds = DURATION_SECONDS;
     el("quiz-title").textContent = data.title;
+
+    const badge = el("mode-badge");
+    badge.textContent = mode === "revision" ? "Revision" : "Test";
+    badge.classList.toggle("revision", mode === "revision");
+
     const warningEl = el("quiz-warning");
     if (meta.warning) {
       warningEl.textContent = "⚠ " + meta.warning;
@@ -86,10 +102,25 @@ async function startTest(paperId) {
     } else {
       warningEl.style.display = "none";
     }
+
+    const revision = mode === "revision";
+    el("progress-track").style.display = revision ? "none" : "";
+    el("clear-btn").style.display = revision ? "none" : "";
+    el("submit-btn").style.display = revision ? "none" : "";
+
+    state.paletteOpen = window.innerWidth > MOBILE_BREAKPOINT;
     showView("quiz");
     renderPalette();
     renderQuestion();
-    startTimer();
+    updatePaletteToggle();
+    if (revision) {
+      clearInterval(state.timerHandle);
+      const timerEl = el("timer");
+      timerEl.textContent = "No time limit";
+      timerEl.classList.remove("low-time");
+    } else {
+      startTimer();
+    }
   } catch (err) {
     alert(
       "Could not load the question data (" + err.message + ").\n\n" +
@@ -131,6 +162,7 @@ function renderPalette() {
     btn.textContent = q.id;
     btn.addEventListener("click", () => {
       state.currentIndex = idx;
+      if (window.innerWidth <= MOBILE_BREAKPOINT) state.paletteOpen = false;
       renderQuestion();
     });
     palette.appendChild(btn);
@@ -148,10 +180,23 @@ function updatePaletteState() {
   const answeredCount = Object.keys(state.answers).length;
   const pct = (answeredCount / state.paper.questions.length) * 100;
   el("progress-fill").style.width = pct + "%";
+  updatePaletteToggle();
+}
+
+function updatePaletteToggle() {
+  const total = state.paper.questions.length;
+  const current = state.currentIndex + 1;
+  const label = state.mode === "revision"
+    ? `Question map (${current}/${total})`
+    : `Question map (${Object.keys(state.answers).length}/${total} answered)`;
+  el("palette-toggle-label").textContent = label;
+  el("palette-toggle").classList.toggle("open", state.paletteOpen);
+  el("question-palette").classList.toggle("collapsed", !state.paletteOpen);
 }
 
 function renderQuestion() {
   const q = state.paper.questions[state.currentIndex];
+  const revision = state.mode === "revision";
   el("q-number").textContent = `Question ${state.currentIndex + 1} of ${state.paper.questions.length}`;
   el("q-text").textContent = q.text;
 
@@ -162,16 +207,28 @@ function renderQuestion() {
     if (optText === undefined) return;
     const label = document.createElement("label");
     label.className = "option";
-    if (state.answers[q.id] === letter) label.classList.add("selected");
+    const isCorrect = letter === q.answer;
+    if (revision) {
+      label.classList.add("static");
+      if (isCorrect) label.classList.add("revision-correct");
+    } else if (state.answers[q.id] === letter) {
+      label.classList.add("selected");
+    }
+    const inputHtml = revision
+      ? ""
+      : `<input type="radio" name="option" value="${letter}" ${state.answers[q.id] === letter ? "checked" : ""} />`;
+    const correctTag = revision && isCorrect ? `<span class="correct-tag">✓ Correct answer</span>` : "";
     label.innerHTML = `
-      <input type="radio" name="option" value="${letter}" ${state.answers[q.id] === letter ? "checked" : ""} />
-      <span><span class="opt-label">${letter}.</span>${escapeHtml(optText)}</span>
+      ${inputHtml}
+      <span><span class="opt-label">${letter}.</span>${escapeHtml(optText)}${correctTag}</span>
     `;
-    label.addEventListener("click", () => {
-      state.answers[q.id] = letter;
-      renderQuestion();
-      updatePaletteState();
-    });
+    if (!revision) {
+      label.addEventListener("click", () => {
+        state.answers[q.id] = letter;
+        renderQuestion();
+        updatePaletteState();
+      });
+    }
     optionsEl.appendChild(label);
   });
 
@@ -280,9 +337,15 @@ function initEventListeners() {
   el("clear-btn").addEventListener("click", clearCurrentAnswer);
   el("submit-btn").addEventListener("click", confirmSubmit);
 
+  el("palette-toggle").addEventListener("click", () => {
+    state.paletteOpen = !state.paletteOpen;
+    updatePaletteToggle();
+  });
+
   el("quit-quiz-link").addEventListener("click", (e) => {
     e.preventDefault();
-    if (confirm("Quit this test? Your progress will be lost.")) {
+    const proceed = state.mode === "revision" || confirm("Quit this test? Your progress will be lost.");
+    if (proceed) {
       clearInterval(state.timerHandle);
       showView("home");
       renderHome();

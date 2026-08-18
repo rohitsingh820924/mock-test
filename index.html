@@ -24,13 +24,22 @@
 
   <!-- QUIZ VIEW -->
   <section id="view-quiz" style="display:none;">
-    <a href="#" class="back-link" id="quit-quiz-link">&larr; Quit to home</a>
     <div class="quiz-header">
-      <div class="quiz-title" id="quiz-title"></div>
+      <div class="quiz-header-left">
+        <a href="#" class="back-link" id="quit-quiz-link" aria-label="Quit to home">&larr;</a>
+        <div class="quiz-title-wrap">
+          <div class="quiz-title" id="quiz-title"></div>
+          <span class="mode-badge" id="mode-badge"></span>
+        </div>
+      </div>
       <div class="timer" id="timer">02:00:00</div>
     </div>
     <div class="quiz-warning" id="quiz-warning" style="display:none;"></div>
-    <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-fill"></div></div>
+    <div class="progress-bar-track" id="progress-track"><div class="progress-bar-fill" id="progress-fill"></div></div>
+    <button type="button" class="palette-toggle" id="palette-toggle">
+      <span id="palette-toggle-label">Question map</span>
+      <span class="palette-toggle-icon" id="palette-toggle-icon">▾</span>
+    </button>
     <div class="question-palette" id="question-palette"></div>
     <div class="question-card">
       <div class="q-number" id="q-number"></div>
