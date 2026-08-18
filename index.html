@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>RSMSSB Computer Instructor — Mock Test</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+  <header class="site-header">
+    <h1>RSMSSB Computer Instructor — Mock Test</h1>
+    <p>Basic &amp; Senior Computer Instructor, 2022 recruitment papers · 100 MCQs each · 2 hours</p>
+  </header>
+
+  <!-- HOME VIEW -->
+  <section id="view-home">
+    <div class="paper-grid" id="paper-grid"></div>
+    <div class="rules">
+      <h3>Exam rules (same as the original paper)</h3>
+      <p>100 questions, 1 mark each, single correct answer. Wrong answers deduct 1/3 mark (negative marking). Unattempted questions score zero. Duration: 2 hours.</p>
+    </div>
+  </section>
+
+  <!-- QUIZ VIEW -->
+  <section id="view-quiz" style="display:none;">
+    <a href="#" class="back-link" id="quit-quiz-link">&larr; Quit to home</a>
+    <div class="quiz-header">
+      <div class="quiz-title" id="quiz-title"></div>
+      <div class="timer" id="timer">02:00:00</div>
+    </div>
+    <div class="quiz-warning" id="quiz-warning" style="display:none;"></div>
+    <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-fill"></div></div>
+    <div class="question-palette" id="question-palette"></div>
+    <div class="question-card">
+      <div class="q-number" id="q-number"></div>
+      <p class="q-text" id="q-text"></p>
+      <div class="options" id="q-options"></div>
+    </div>
+    <div class="nav-buttons">
+      <button class="btn btn-secondary" id="prev-btn">&larr; Previous</button>
+      <div class="right-group">
+        <button class="btn btn-secondary" id="clear-btn">Clear response</button>
+        <button class="btn btn-secondary" id="next-btn">Next &rarr;</button>
+        <button class="btn btn-primary" id="submit-btn">Submit test</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS VIEW -->
+  <section id="view-results" style="display:none;">
+    <a href="#" class="back-link" id="results-back-link">&larr; Back to home</a>
+    <div class="score-summary">
+      <div class="score-value" id="score-value"></div>
+      <div class="score-out-of" id="score-out-of"></div>
+      <div class="stat-row">
+        <div class="stat correct"><div class="stat-value" id="stat-correct"></div><div class="stat-label">Correct</div></div>
+        <div class="stat wrong"><div class="stat-value" id="stat-wrong"></div><div class="stat-label">Wrong</div></div>
+        <div class="stat unattempted"><div class="stat-value" id="stat-unattempted"></div><div class="stat-label">Unattempted</div></div>
+      </div>
+    </div>
+    <div class="filter-bar" id="review-filter-bar">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="wrong">Wrong</button>
+      <button data-filter="unattempted">Unattempted</button>
+      <button data-filter="correct">Correct</button>
+    </div>
+    <div id="review-list"></div>
+  </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

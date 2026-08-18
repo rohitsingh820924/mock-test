@@ -1,0 +1,1106 @@
+{
+  "id": "sci-1",
+  "title": "Senior Computer Instructor — Paper I (2022)",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What efforts should be made by the teachers to explain technical terms or difficult concepts of a lesson?",
+      "options": {
+        "A": "Explaining with the help of examples",
+        "B": "Explaining with the help of TLM",
+        "C": "Explaining with the help of drawing a diagram on the blackboard",
+        "D": "Above all"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "text": "Which of the following is an example of effective motivational strategy to encourage students to learn?",
+      "options": {
+        "A": "Giving opportunities for competition to students in class",
+        "B": "Providing scaffolding specially, when students learn a new skill",
+        "C": "Emphasis on competition of work rather than learning",
+        "D": "To dictate the answers of questions to students"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "text": "Sequence of 5 E's in Roger Bybee's 5 'E' model -",
+      "options": {
+        "A": "Explore, Elaborate, Evaluate, Engage, Explain",
+        "B": "Engage, Explore, Explain, Elaborate, Evaluate",
+        "C": "Evaluate, Elaborate, Engage, Explore, Explain",
+        "D": "Elaborate, Engage, Evaluate, Explore, Explain"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "text": "Children are usually egocentric during ................ and ............. stages.",
+      "options": {
+        "A": "Sensorimotor, Preoperational",
+        "B": "Formal operational, Sensorimotor",
+        "C": "Preoperational, Concrete operational",
+        "D": "Concrete operational, Formal operational"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "text": "In how many different ways can the letters of the word ALLAHABAD be arranged?",
+      "options": {
+        "A": "3780",
+        "B": "7890",
+        "C": "7565",
+        "D": "None of these"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "text": "In a row, Suman is ninth from the left. Akash is eighth from the right. Nihal is standing exactly at middle position between these two. What could be the minimum number of persons placed in a row?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "text": "Two statements and two conclusion are given below. You have to decide which of the given conclusions logically follow from the given statements, disregarding commonly known facts.\nStatements: Some horses are cats. All cats are hens.\nConclusions: (I) Some hens are horses.\n(II) Some horses are hens.",
+      "options": {
+        "A": "Only conclusion I follows",
+        "B": "Only conclusion II follows",
+        "C": "Both conclusion I and II follow",
+        "D": "Neither conclusion I nor II follow"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "text": "A question and two statements are given below. You have to decide which statement is sufficient to answer the given question.\nHow much money do R and S have together?\nStatements : (I) S has ₹200 less than T.\n(II) R has ₹300 more than T.",
+      "options": {
+        "A": "Only I is sufficient",
+        "B": "Only II is sufficient",
+        "C": "Both I and II are sufficient together",
+        "D": "Neither I nor II are sufficient"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "text": "Study the following pie chart carefully and answer the question given below-\nThe pie-chart given below shows the percentage distribution of the number of tickets sold by five different theatres. The number of tickets sold on Friday = 950\n(PVR 10%, Cinepolis 20%, Mukta A2 16%, Rangmahal Cineplex 24%, Jyoti Cineplex 30%)\nOut of the number of tickets sold by Rangmahal Cineplex 7/12 were purchased by females and out of the number of tickets sold by Jyoti Cineplex 1/19 were purchased by females. What was the total number of tickets purchased by females from Rangmahal Cineplex and Jyoti Cineplex together?",
+      "options": {
+        "A": "148",
+        "B": "143",
+        "C": "126",
+        "D": "152"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "text": "One term is wrong in the following series. Find that wrong term -\n4, 15, 64, 5, 25, 125, 6, 36, 216",
+      "options": {
+        "A": "64",
+        "B": "25",
+        "C": "36",
+        "D": "15"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "text": "If P denotes '+', R denotes '×', S denotes '−', and T denotes '÷', then what will be the value of 5R9P7S9T3P6?",
+      "options": {
+        "A": "128",
+        "B": "59",
+        "C": "55",
+        "D": "54"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "text": "Rohit multiplies a number by 2 instead of dividing the number by 2. Resultant number is what percentage of the correct value?",
+      "options": {
+        "A": "200%",
+        "B": "300%",
+        "C": "50%",
+        "D": "400%"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "text": "Choose the correct statement with respect to interfaces –\n(i) Java does not support “multiple inheritance” however, it can be achieved by using interfaces.\n(ii) Unless the class that implements the interface is abstract, all the methods of the interface need to be defined in the class.\n(iii) To implement multiple interfaces, separate them with a comma (,).",
+      "options": {
+        "A": "Only (i)",
+        "B": "(i) and (ii)",
+        "C": "(ii) and (iii)",
+        "D": "(i), (ii) and (iii)"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "text": "Match the following –\nList - I\n(i) A method that is used to create an instantiation of a class\n(ii) A signal that something has happened to stop normal execution of a program\n(iii) A graphical image that is usually stored in a file\n(iv) Converting one type of value to another type is called\nList - II\n(a) Bitmap\n(b) Type casting\n(c) Exception\n(d) Constructor",
+      "options": {
+        "A": "(i)-b, (ii)-c, (iii)-d, (iv)-a",
+        "B": "(i)-c, (ii)-d, (iii)-b, (iv)-a",
+        "C": "(i)-a, (ii)-b, (iii)-c, (iv)-d",
+        "D": "(i)-d, (ii)-c, (iii)-a, (iv)-b"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "text": "Hexa decimal numbers are a mixture of -",
+      "options": {
+        "A": "Octal and decimal numbers",
+        "B": "Binary and octal numbers",
+        "C": "Letters and decimal digits",
+        "D": "Binary and decimal numbers"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "text": "Consider the following statement –\nI. A child process that remains running even after its parent process is terminated or completed without waiting for the child process execution is called an orphan.\nII. A process that has completed its task but still, it shows an entry in a process table is called a zombie process.",
+      "options": {
+        "A": "Both are true",
+        "B": "Both are false",
+        "C": "Only I is true",
+        "D": "Only II is true"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "text": "Who is known as the father of Artificial Intelligence (AI)?",
+      "options": {
+        "A": "Ada Fisher",
+        "B": "Alan Turing",
+        "C": "John McCarthy",
+        "D": "Allen Newell"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "text": "Binary 101110.11 is equal to -",
+      "options": {
+        "A": "(56.6)₈ Only",
+        "B": "(46.75)₁₀ Only",
+        "C": "(2E.C)₁₆ Only",
+        "D": "All options are correct"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "text": "Which protocol layer uses the protocol SMTP, HTTP, FTP?",
+      "options": {
+        "A": "Application layer",
+        "B": "Transport layer",
+        "C": "Internal layer",
+        "D": "Hardware layer"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "text": "Which of the following are used to generate a message digest by the network security protocols?\n(P) RSA (Q) SHA-1 (R) DES (S) MDS",
+      "options": {
+        "A": "P and R only",
+        "B": "Q and R only",
+        "C": "Q and S only",
+        "D": "R and S only"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 21,
+      "text": "The minimum positive integers p such that 3ᵖ modulo 17 = 1 is -",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "12",
+        "D": "16"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "text": "What does CSA stand for?",
+      "options": {
+        "A": "Computer Service Architecture",
+        "B": "Computer Speed Addition",
+        "C": "Carry Save addition",
+        "D": "None of the mentioned"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "text": "Match TCP/IP layers and protocols -\nColumn – I\n(P) Transport layer\n(Q) Network (internet) layer\n(R) Application layer\nColumn – II\n1. ICMP\n2. FTP\n3. UDP",
+      "options": {
+        "A": "P-2, Q-1, R-3",
+        "B": "P-1, Q-2, R-3",
+        "C": "P-3, Q-1, R-2",
+        "D": "P-3, Q-2, R-1"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "text": "Ethernet uses ........... physical address that is imprinted on the Network Interface Card (NIC).",
+      "options": {
+        "A": "48-bits",
+        "B": "48-bytes",
+        "C": "4-bytes",
+        "D": "128-bits"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "text": "What does DDoS stand for?",
+      "options": {
+        "A": "Data Denial-of-Service",
+        "B": "Distributed Denial-of-Service",
+        "C": "Distributed Data of Server",
+        "D": "Distribution of Data Service"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "text": "If (146)ₓ + (313)ₓ₋₂ = (246)₈, then the value of base x is -",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "9"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "text": "Consider an undirected un-weighted graph G. Let a breadth first traversal of G be done starting from a node r. Let d(r,u) and d(r,v) be the length of the shortest path from r to u and v respectively in G. If u is visited before v during the breadth first traversal, which of the following statement is correct?",
+      "options": {
+        "A": "d (r,u) < d (r,v)",
+        "B": "d (r,u) > d (r,v)",
+        "C": "d (r,u) <= d (r,v)",
+        "D": "None of the above"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "text": "Which CSS property can provide to add an effect when changing from one style to another, without suing flash animations or java script?",
+      "options": {
+        "A": "Associations",
+        "B": "Transitions",
+        "C": "Transistor",
+        "D": "None of the above"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "text": "What does OS X has?",
+      "options": {
+        "A": "Monolithic kernel with nodules",
+        "B": "Microkernel",
+        "C": "Monolithic kernel",
+        "D": "Hybrid kernel"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "text": "If a process, fails most operating system write the error information to a -",
+      "options": {
+        "A": "New file",
+        "B": "Another running process",
+        "C": "Log file",
+        "D": "None of the mentioned"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "text": "When a process is in a “Blocked” state it waits for some I/O service. When the service is completed it goes to the -",
+      "options": {
+        "A": "Terminated State",
+        "B": "Suspended state",
+        "C": "Running state",
+        "D": "Ready state"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 32,
+      "text": "Which of the following highly uses the concept of an array?",
+      "options": {
+        "A": "Binary search tree",
+        "B": "Caching",
+        "C": "Spatial locality",
+        "D": "Scheduling of processes"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "text": "Which of the following is not a type of constructor?",
+      "options": {
+        "A": "Copy constructor",
+        "B": "Friend constructor",
+        "C": "Default constructor",
+        "D": "Parameterized constructor"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "text": "How many types of polymorphisms are supported by C++?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "text": "................ is an indirect measure of software development process.",
+      "options": {
+        "A": "Cost",
+        "B": "Effort applied",
+        "C": "Efficiency",
+        "D": "All of the mentioned"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "text": "What is the another name for the circular queue among the following options?",
+      "options": {
+        "A": "Square buffer",
+        "B": "Rectangle buffer",
+        "C": "Ring buffer",
+        "D": "None of the above"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "text": "................ specification is also known as SRS document.",
+      "options": {
+        "A": "White box",
+        "B": "Grey box",
+        "C": "Black box",
+        "D": "None of the mentioned"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "text": "Which of the following principle does queue use?",
+      "options": {
+        "A": "LIFO principle",
+        "B": "FIFO principle",
+        "C": "Linear tree",
+        "D": "Ordered array"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 39,
+      "text": "Quantizing noise occurs in -",
+      "options": {
+        "A": "PCM",
+        "B": "TDM",
+        "C": "FDM",
+        "D": "PPM"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "text": "Register renaming is done in pipelined processors -",
+      "options": {
+        "A": "As an alternative to register allocation at compile time",
+        "B": "For efficient access to function parameters and local variables",
+        "C": "To handle certain kind of hazards",
+        "D": "As part of address translation"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 41,
+      "text": "Which of the following is the default authentication mode for IIS?",
+      "options": {
+        "A": "Anonymous",
+        "B": "Windows",
+        "C": "Basic authentication",
+        "D": "None of these"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "text": "What is the correct HTML for creating a hyperlink?",
+      "options": {
+        "A": "<a name = : \" \"> A </a>",
+        "B": "<a> B </a>",
+        "C": "<a href = \"http://www.example.com\">example</a>",
+        "D": "<a url> = \"http://www.example.com\">example</a>"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 43,
+      "text": "To match the specific XML elements child like of parent element is the syntax will be -",
+      "options": {
+        "A": "<xsl:template match = \"PLANET_NAME\">",
+        "B": "<xsl:template match = \"PLANET/NAME\">",
+        "C": "<xsl:template match = \"NAME\">",
+        "D": "<xsl:template match = \"//\">"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "text": "Which of the following statements are true?\nI. Shortest Remaining Time First(SRTF) scheduling may cause starvation.\nII. Preemptive scheduling may cause starvation.\nIII. Round robin is better than FCFS in terms of response time.",
+      "options": {
+        "A": "I only",
+        "B": "I & III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 45,
+      "text": "If the channel band is limited to 6 kHz and signal to noise ratio is 16, what would be the capacity of channel?",
+      "options": {
+        "A": "15.15 kbps",
+        "B": "24.74 kbps",
+        "C": "30.12 kbps",
+        "D": "52.18 kbps"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 46,
+      "text": "Which type of channel does not represent any correlation between input and output symbols?",
+      "options": {
+        "A": "Noiseless channel",
+        "B": "Lossless channel",
+        "C": "Useless channel",
+        "D": "Deterministic channel"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "text": "What will be the path loss in dB for an open air site?",
+      "options": {
+        "A": "-8.27 dB",
+        "B": "-80.27 dB",
+        "C": "80.27 dB",
+        "D": "8.27 dB"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 48,
+      "text": "Which of the following values is the correct value of this hexadecimal code 1F.01B?",
+      "options": {
+        "A": "35.0065918",
+        "B": "32.0065918",
+        "C": "31.0065918",
+        "D": "30.0065918"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 49,
+      "text": "The decimal equivalent of binary number 0.0111 is -",
+      "options": {
+        "A": "4.375",
+        "B": "0.4375",
+        "C": "0.5375",
+        "D": "-0.4375"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "text": "Machine learning is a field of artificial intelligence consisting of learning algorithms that-",
+      "options": {
+        "A": "Improve their performance",
+        "B": "At executing some task",
+        "C": "Over time with experience",
+        "D": "All of the above"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 51,
+      "text": "Which of the following is a type of computer architecture and its subcategories?",
+      "options": {
+        "A": "Von Neumann and micro architecture",
+        "B": "Instruction set architecture",
+        "C": "System design",
+        "D": "All of the mentioned"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 52,
+      "text": "The postfix form of the expression (A+B)*(C*D-E)*F/G, is -",
+      "options": {
+        "A": "AB+CD*E-FG/**",
+        "B": "AB+CD*E-F**G/",
+        "C": "AB+CD*E-*F*G/",
+        "D": "AB+CDE*-*F*G/"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 53,
+      "text": "Which of the following architecture is suitable for a wide range of data types?",
+      "options": {
+        "A": "IA - 32",
+        "B": "ARM",
+        "C": "ASUS firebird",
+        "D": "68000"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 54,
+      "text": "In Wi-Fi security, which of the following protocol is more used?",
+      "options": {
+        "A": "WPA",
+        "B": "WPA2",
+        "C": "WPS",
+        "D": "Both (A) and (C)"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 55,
+      "text": "In which steps of SDLC actual programming of software code is done?",
+      "options": {
+        "A": "Development and documentation",
+        "B": "Maintenance and evaluation",
+        "C": "Design",
+        "D": "Analysis"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 56,
+      "text": "Which of the following is a first computer virus?",
+      "options": {
+        "A": "Sasser",
+        "B": "Blaster",
+        "C": "Creeper",
+        "D": "Both (A) and (C)"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 57,
+      "text": "Which one of the following errors will be handled by the operating system?",
+      "options": {
+        "A": "Lack of paper in printer",
+        "B": "Connection failure in the network",
+        "C": "Power failure",
+        "D": "All of the above"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 58,
+      "text": "Consider the following in the context of internet -\nColumn-I\n(P) Vint Cerf\n(Q) Mark Zuckerberg\n(R) Larry Page\nColumn-II\n1. Facebook\n2. Google\n3. Internet\nMatch column-I and column-II -",
+      "options": {
+        "A": "P-2, Q-1, R-3",
+        "B": "P-1, Q-3, R-2",
+        "C": "P-3, Q-2, R-1",
+        "D": "P-3, Q-1, R-2"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 59,
+      "text": "Reverse polish notation for infix expression (A+B)*C-D/E will be -",
+      "options": {
+        "A": "-*+ABC/DE",
+        "B": "AB+CD-*E/",
+        "C": "AB+C*DE-/",
+        "D": "AB+C*DE/-"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 60,
+      "text": "In context of internet consider the following -\nColumn-I\n(P) DUCKDUCKGO\n(Q) FIREFOX\n(R) SKYPE\nColumn-II\n1. Browser\n2. Video conferencing\n3. Search engine\nWhich of the following is correct match of column-I and column-II?",
+      "options": {
+        "A": "P-1, Q-3, R-2",
+        "B": "P-2, Q-1, R-3",
+        "C": "P-3, Q-1, R-2",
+        "D": "P-3, Q-2, R-1"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 61,
+      "text": "Which of the following is an offline Messaging App?",
+      "options": {
+        "A": "Vojer",
+        "B": "Bing",
+        "C": "Yandex",
+        "D": "Lycos"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 62,
+      "text": "Let relation R2 has a ‘foreign key’ that refers to primary key of relation R1. Which of the following operation may cause violation of referential integrity constraints?",
+      "options": {
+        "A": "Insertion of new tuple into R2",
+        "B": "Deletion of tuple from R1",
+        "C": "Both option (A) and option (B)",
+        "D": "Neither option (A) nor option (B)"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 63,
+      "text": "In K-Map, those groups which cover at least one minterm that can’t be covered by any other prime implicant is called-",
+      "options": {
+        "A": "Prime Implicit",
+        "B": "Essential Prime Implicit",
+        "C": "Redundant Prime Implicit",
+        "D": "Selective Prime Implicit"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 64,
+      "text": "Cascading termination refers to a termination of all child processes, if the parent process terminates -",
+      "options": {
+        "A": "normally or abnomally",
+        "B": "abnormally",
+        "C": "normally",
+        "D": "None of the mentioned"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 65,
+      "text": "Binary Coded Decimal (BCD) numbers express each digit in a -",
+      "options": {
+        "A": "Bit",
+        "B": "Byte",
+        "C": "Nibble",
+        "D": "All of the above"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 66,
+      "text": "Which of the following format specifiers can be used to read floating type values, in C programming?",
+      "options": {
+        "A": "%e",
+        "B": "%f",
+        "C": "%g",
+        "D": "All options are correct"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 67,
+      "text": "The use of technology to enhance learning process is called ............. in education.",
+      "options": {
+        "A": "IT",
+        "B": "ICT",
+        "C": "Information Technique",
+        "D": "Communication Technology"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 68,
+      "text": "Register is a group of -",
+      "options": {
+        "A": "Flip-Flop",
+        "B": "OR gate",
+        "C": "AND gate",
+        "D": "None of these"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 69,
+      "text": "The word which describes the importance of software design is -",
+      "options": {
+        "A": "Complexity",
+        "B": "Quality",
+        "C": "Efficiency",
+        "D": "Accuracy"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 70,
+      "text": "What is the port number of the HTTP?",
+      "options": {
+        "A": "80",
+        "B": "25",
+        "C": "20/21",
+        "D": "23"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 71,
+      "text": "ARP stands for-",
+      "options": {
+        "A": "Address Routing Protocol",
+        "B": "Address Routing Packet",
+        "C": "Address Resolution Protocol",
+        "D": "Address Routing Program"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 72,
+      "text": "Secure Hash Algorithm-1 (SHA-1) has a message digest of-",
+      "options": {
+        "A": "160 bits",
+        "B": "512 bits",
+        "C": "628 bits",
+        "D": "820 bits"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 73,
+      "text": "GSM technology was a standard developed by -",
+      "options": {
+        "A": "United Kingdom",
+        "B": "United States",
+        "C": "Europe",
+        "D": "Australia"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 74,
+      "text": "IPv4 address have a size of -",
+      "options": {
+        "A": "32 bit",
+        "B": "64 bit",
+        "C": "128 bit",
+        "D": "256 bit"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 75,
+      "text": "A proxy firewall filter works at -",
+      "options": {
+        "A": "Physical layer",
+        "B": "Data link layer",
+        "C": "Network layer",
+        "D": "Application layer"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 76,
+      "text": "Global Positioning System uses -",
+      "options": {
+        "A": "CDMA",
+        "B": "SDMA",
+        "C": "FDMA",
+        "D": "TDMA"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 77,
+      "text": "Software Quality Assurance (SQA) encompasses -",
+      "options": {
+        "A": "Verification",
+        "B": "Validation",
+        "C": "Both (A) and (B)",
+        "D": "None of the above"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 78,
+      "text": "Which feature of OOP boost the code reusability?",
+      "options": {
+        "A": "Encapsulation",
+        "B": "Polymarphism",
+        "C": "Inheritance",
+        "D": "Abstraction"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 79,
+      "text": "DHTML is not a standardized language for which company?",
+      "options": {
+        "A": "Microsoft",
+        "B": "Oracle",
+        "C": "W3 schools",
+        "D": "Facebook"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 80,
+      "text": "If we implement heap as maximum heap, adding a new node of value 15 to the left most node of right subtree, what value will be at leaf nodes of the right subtree of the heap?\n(Heap tree: root 100; children 19, 36; 19's children 17, 3; 36's children 25, 1; 17's children 2, 7)",
+      "options": {
+        "A": "15 and 1",
+        "B": "25 and 1",
+        "C": "3 and 1",
+        "D": "2 and 3"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 81,
+      "text": "Which of the following is not a symmetric key cryptography algorithm?",
+      "options": {
+        "A": "RC4",
+        "B": "Blowfish",
+        "C": "Diffie- Hellman",
+        "D": "DES"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 82,
+      "text": "Which method is used for both error detection and error correction method in computer networking?",
+      "options": {
+        "A": "Single Parity Check",
+        "B": "Hamming Distance",
+        "C": "Cyclic Redundancy Check (CRC)",
+        "D": "Checksum"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 83,
+      "text": "Select the false statement about CDMA technology –\nI. CDMA technology optimizes the use of available bandwidth as it transmits over the entire frequency range.\nII. Each user in a CDMA system uses a different code to modulate their signal.\nIII. CDMA technology offers less security as compared to the GSM technology.\nIV. A SIM card is always required for the working of a CDMA device.",
+      "options": {
+        "A": "Only (I)",
+        "B": "Only (II)",
+        "C": "(I) and (II)",
+        "D": "(III) and (IV)"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 84,
+      "text": "An entity is represented by set of -",
+      "options": {
+        "A": "Attibutes",
+        "B": "Relationship",
+        "C": "Model",
+        "D": "None"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 85,
+      "text": "The correct sequence of HTML tags for starting a webpage is -",
+      "options": {
+        "A": "Head, Title, HTML, Body",
+        "B": "HTML, Body, Title, Head",
+        "C": "Head, Title, HTML, Body",
+        "D": "HTML, Head, Title, Body"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 86,
+      "text": "Which of the following document contains the user system requirement?",
+      "options": {
+        "A": "SRD",
+        "B": "DDD",
+        "C": "SDD",
+        "D": "SRS"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 87,
+      "text": "The Knapsack problem where the objective function is to minimize the profit is -",
+      "options": {
+        "A": "Greedy",
+        "B": "Dynamic 0/1",
+        "C": "Back tracking",
+        "D": "Branch & Bound 0/1"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 88,
+      "text": "What will be the output of the program?\nPublic class test 2 {\n  Public static void main (String [ ] args) {\n    StringBuffer.S1 = newStringBuffer (\"Complete\");\n    S1.setCharAt(1, 'i');\n    S1.setCharAt(7, 'd');\n    System.out.println (S1);\n  }\n}",
+      "options": {
+        "A": "Complete",
+        "B": "lomplede",
+        "C": "Cimpletd",
+        "D": "Coipletd"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 89,
+      "text": "An advantage of chained hash table (external hashing) over the open addressing scheme is -",
+      "options": {
+        "A": "Worst case complexity of search operations is less",
+        "B": "Space used is less",
+        "C": "Deletion is easier",
+        "D": "None of the above"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 90,
+      "text": "Which one of the following is an application of queue data structure?",
+      "options": {
+        "A": "When a resource is shared among multiple consumers",
+        "B": "When data is transferred asynchronously between two processes",
+        "C": "Load balancing",
+        "D": "All of the above"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 91,
+      "text": "In context of network security match the following–\nColumn – I\n(P) Fabrication\n(Q) Modification\n(R) Interception\nColumn-II\n1. Message confidentiality\n2. Message integrity\n3. Authentication",
+      "options": {
+        "A": "P-1, Q-3, R-2",
+        "B": "P-2, Q-1, R-3",
+        "C": "P-3, Q-1, R-2",
+        "D": "P-3, Q-2, R-1"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 92,
+      "text": "CPU scheduling is the basis of -",
+      "options": {
+        "A": "Multiprograming operating system",
+        "B": "Large memory sized systems",
+        "C": "Multiprocessor systems",
+        "D": "None of the mentioned"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 93,
+      "text": "Network devices .................... and ............. are used at physical layer.",
+      "options": {
+        "A": "Gateway, Bridge",
+        "B": "Router, Repeater",
+        "C": "Hub, Switch",
+        "D": "Repeater, Hub"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 94,
+      "text": "Which of the following events is/are exposed by the Data table object?",
+      "options": {
+        "A": "RowChanged",
+        "B": "ColumnChanged",
+        "C": "RowChanging",
+        "D": "All of the above"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 95,
+      "text": "8’s complement of (7650) is -",
+      "options": {
+        "A": "0230",
+        "B": "0130",
+        "C": "1230",
+        "D": "3450"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 96,
+      "text": "Choose the correct statements –\n(i) Simplex reflex agents take decisions on the basis of the current percepts and past history.\n(ii) When uniqueness in the agents current state completely determines the next state of the agent, the environment is said to be deterministic.\n(iii) The environment is semi-dynamic if the environment itself does not change with the passage of time but the agent’s performance score does.",
+      "options": {
+        "A": "(i) and (iii)",
+        "B": "(i) and (ii)",
+        "C": "(ii) and (iii)",
+        "D": "All of the above"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 97,
+      "text": "Which one of the following is the process of inserting an element in the stack?",
+      "options": {
+        "A": "Insert",
+        "B": "Add",
+        "C": "Push",
+        "D": "None of the above"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 98,
+      "text": "Match the following –\nList – I\nA. Disk Scheduling\nB. Batch Processing\nC. Time Sharing\nD. Interrupt Processing\nList – II\n1. Round Robin\n2. Scan\n3. LIFO\n4. FIFO\nCode -",
+      "options": {
+        "A": "A-3, B-4, C-2, D-1",
+        "B": "A-4, B-3, C-2, D-1",
+        "C": "A-2, B-4, C-1, D-3",
+        "D": "A-3, B-4, C-1, D-2"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 99,
+      "text": "For defining the best time complexity, let f(n) = log(n) and g(n) = √n, ........",
+      "options": {
+        "A": "f(n) ∈ Ω (g(n)), but g(n) ∉ Ω (f (n))",
+        "B": "f(n) ∉ Ω (g(n)), but g(n) ∈ Ω (f (n))",
+        "C": "f(n) ∉ Ω (g(n)), and g(n) ∉ Ω (f (n))",
+        "D": "f(n) ∈ Ω (g(n)), and g(n) ∈ Ω (f (n))"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 100,
+      "text": "Which of these is fault base testing technique?",
+      "options": {
+        "A": "Stress testing",
+        "B": "Unit testing",
+        "C": "Beta testing",
+        "D": "Mutation testing"
+      },
+      "answer": "A"
+    }
+  ]
+}
